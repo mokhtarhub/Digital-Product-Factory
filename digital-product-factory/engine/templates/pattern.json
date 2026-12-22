@@ -1,0 +1,96 @@
+{
+  "type": "pattern",
+  "title": "Theme Digital Papers",
+  "sub": "40 seamless patterns, 12x12 in",
+  "hero": {
+    "big": "40",
+    "small": "SEAMLESS PAPERS"
+  },
+  "pattern": {
+    "prefix": "theme-paper",
+    "inches": 12,
+    "repeats": 1,
+    "compose": {
+      "main": [
+        {
+          "file": "sheet1.png",
+          "rows": 3,
+          "cols": 3
+        }
+      ],
+      "fillers": [],
+      "size": 3600,
+      "tolerance": 12,
+      "holes": true,
+      "papers": [
+        {
+          "layout": "toss",
+          "bg": "#F8E1E4",
+          "count": 36,
+          "scale": 0.14,
+          "spacing": 0.6
+        },
+        {
+          "layout": "grid",
+          "bg": "#FFF7EE",
+          "motifs": [
+            0
+          ],
+          "cells": 6,
+          "scale": 0.1,
+          "rotate": 0
+        },
+        {
+          "layout": "halfdrop",
+          "bg": "#E9EFE6",
+          "motifs": [
+            1
+          ],
+          "cells": 5,
+          "scale": 0.14,
+          "rotate": 10
+        },
+        {
+          "layout": "toss",
+          "bg": "#FFFFFF",
+          "bg_style": "gingham",
+          "bg2": "#F2B8C3",
+          "motifs": [
+            2,
+            3
+          ],
+          "count": 24,
+          "scale": 0.14,
+          "spacing": 0.6
+        }
+      ]
+    }
+  },
+  "counts_extra": [
+    12,
+    300,
+    3600
+  ],
+  "steps": [
+    "Download the ZIP",
+    "Unzip the 40 papers",
+    "Use them in any project"
+  ],
+  "cf": {
+    "title": "40 Theme Digital Papers",
+    "category": "AI Generated Graphic > Patterns",
+    "price": 2,
+    "intro": "One sentence: what it is and who it is for.",
+    "uses": [
+      "use 1",
+      "use 2",
+      "use 3"
+    ],
+    "style": "Style and colours in one or two sentences.",
+    "tags": [
+      "tag1",
+      "tag2",
+      "... 20 to 40 tags"
+    ]
+  }
+}

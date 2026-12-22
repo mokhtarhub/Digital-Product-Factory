@@ -1,0 +1,46 @@
+{
+  "type": "bundle",
+  "title": "Theme Bundle",
+  "sub": "Clipart + coloring pages",
+  "hero": {
+    "big": "50",
+    "small": "ITEMS"
+  },
+  "clipart": {
+    "sheets": [
+      {
+        "file": "sheet1.png",
+        "rows": 3,
+        "cols": 3
+      }
+    ],
+    "size": 3000,
+    "tolerance": 12,
+    "holes": true
+  },
+  "printable": {
+    "sections": [
+      {
+        "name": "Coloring Pages",
+        "glob": "page_*"
+      }
+    ]
+  },
+  "cf": {
+    "title": "Theme Clipart and Coloring Bundle",
+    "category": "AI Generated Graphic > Illustrations",
+    "price": 2,
+    "intro": "One sentence: what it is and who it is for.",
+    "uses": [
+      "use 1",
+      "use 2",
+      "use 3"
+    ],
+    "style": "Style and colours in one or two sentences.",
+    "tags": [
+      "tag1",
+      "tag2",
+      "... 20 to 40 tags"
+    ]
+  }
+}

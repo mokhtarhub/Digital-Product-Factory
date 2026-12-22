@@ -1,0 +1,35 @@
+{
+  "type": "printable",
+  "title": "Theme Coloring Pages",
+  "sub": "30 pages, Letter + A4",
+  "printable": {
+    "sections": [
+      {
+        "name": "Coloring Pages",
+        "glob": "page_*"
+      }
+    ]
+  },
+  "steps": [
+    "Download the ZIP",
+    "Open the PDF",
+    "Print and color"
+  ],
+  "cf": {
+    "title": "30 Theme Coloring Pages",
+    "category": "AI Generated Graphic > Coloring Pages",
+    "price": 2,
+    "intro": "One sentence: what it is and who it is for.",
+    "uses": [
+      "use 1",
+      "use 2",
+      "use 3"
+    ],
+    "style": "Style and colours in one or two sentences.",
+    "tags": [
+      "tag1",
+      "tag2",
+      "... 20 to 40 tags"
+    ]
+  }
+}

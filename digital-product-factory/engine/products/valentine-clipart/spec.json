@@ -1,0 +1,33 @@
+{
+  "type": "clipart",
+  "title": "Valentine Watercolor Clipart",
+  "sub": "9 PNG, transparent, 300 DPI",
+  "file_name": "Valentine-Watercolor-Clipart",
+  "brand": {"bg": "#FBEFF1", "accent": "#A3283C", "text": "#3A2A2D"},
+  "clipart": {
+    "sheets": [{"file": "valentine-sheet.png", "rows": 3, "cols": 3}],
+    "size": 3000, "tolerance": 12, "holes": true,
+    "hole_min": {"valentine-sheet_08": 1},
+    "names": ["red-heart", "pink-heart", "small-hearts", "pink-rose", "green-leaves",
+              "gold-sparkle", "cherries", "white-daisy", "pink-bow"]
+  },
+  "counts_extra": [300],
+  "included": ["9 PNG clipart images", "Transparent backgrounds", "{px}, 300 DPI",
+               "Each image saved separately", "Delivered in one ZIP file"],
+  "notes": ["Transparent PNG, ready to use", "{px} at 300 DPI",
+            "Works in Canva, Cricut Design Space, Photoshop", "Digital download, nothing shipped"],
+  "steps": ["Download the ZIP", "Unzip the 9 PNG files", "Create cards, crafts and more"],
+  "closeup_note": "Soft watercolor details, clean transparent edges",
+  "cf": {
+    "title": "9 Valentine Watercolor Clipart PNG",
+    "category": "AI Generated Graphic > Illustrations",
+    "price": 2,
+    "intro": "Sweet Valentine watercolor clipart: 9 watercolor hearts, a pink rose, cherries, a daisy, a bow and more, all on transparent backgrounds.",
+    "uses": ["Valentine cards, invitations and gift tags", "Scrapbooking, junk journals and planner stickers",
+             "Sublimation: shirts, mugs, tumblers", "Social media graphics and shop branding"],
+    "style": "Soft watercolor in blush pink, cream and deep red with green leaves and gold accents. Every piece matches.",
+    "tags": ["valentine", "valentines day", "clipart", "png", "watercolor", "hearts", "heart", "rose",
+             "cherries", "daisy", "bow", "love", "pink", "red", "sublimation", "transparent", "scrapbook",
+             "junk journal", "stickers", "card making", "romantic", "cute", "illustration", "february"]
+  }
+}

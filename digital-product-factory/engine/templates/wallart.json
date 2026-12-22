@@ -1,0 +1,35 @@
+{
+  "type": "wallart",
+  "title": "Theme Wall Art Print",
+  "sub": "5 print ratios, 300 DPI",
+  "wallart": {
+    "masters": [
+      "print1.png"
+    ],
+    "prefix": "theme-print"
+  },
+  "notes": [
+    "2x3: 4x6 to 24x36 in",
+    "3x4: 6x8 to 18x24 in",
+    "4x5: 8x10, 16x20 in",
+    "11x14 in",
+    "ISO: A5 to A1"
+  ],
+  "cf": {
+    "title": "Theme Wall Art Printable",
+    "category": "AI Generated Graphic > Illustrations",
+    "price": 2,
+    "intro": "One sentence: what it is and who it is for.",
+    "uses": [
+      "use 1",
+      "use 2",
+      "use 3"
+    ],
+    "style": "Style and colours in one or two sentences.",
+    "tags": [
+      "tag1",
+      "tag2",
+      "... 20 to 40 tags"
+    ]
+  }
+}

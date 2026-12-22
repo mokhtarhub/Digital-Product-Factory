@@ -1,0 +1,45 @@
+{
+  "type": "pattern",
+  "title": "Valentine Digital Papers",
+  "sub": "8 seamless patterns, 12x12 in",
+  "file_name": "Valentine-Digital-Papers",
+  "brand": {"bg": "#FBEFF1", "accent": "#A3283C", "text": "#3A2A2D"},
+  "hero": {"big": "8", "small": "SEAMLESS PAPERS"},
+  "pattern": {
+    "prefix": "valentine-paper",
+    "inches": 12, "repeats": 1,
+    "compose": {
+      "main": [{"file": "valentine-sheet.png", "rows": 3, "cols": 3}],
+      "size": 3600, "tolerance": 12, "holes": true, "hole_min": {"valentine-sheet_08": 1},
+      "papers": [
+        {"layout": "toss", "bg": "#F8E1E4", "count": 36, "scale": 0.14, "motifs": [0, 1, 2, 3, 6, 8], "spacing": 0.6},
+        {"layout": "toss", "bg": "#FFF7EE", "count": 36, "scale": 0.14, "motifs": [0, 1, 3, 6, 7, 8], "spacing": 0.6},
+        {"layout": "grid", "bg": "#F8E1E4", "motifs": [0], "cells": 6, "scale": 0.1, "rotate": 0},
+        {"layout": "halfdrop", "bg": "#FFF7EE", "motifs": [3], "cells": 5, "scale": 0.14, "rotate": 10},
+        {"layout": "toss", "bg": "#FFF3F5", "bg_style": "gingham", "bg2": "#F2B8C3", "motifs": [1, 8], "count": 24, "scale": 0.14, "spacing": 0.6},
+        {"layout": "halfdrop", "bg": "#E9EFE6", "motifs": [6], "cells": 4, "scale": 0.16, "rotate": 8},
+        {"layout": "toss", "bg": "#7E1D2B", "count": 36, "scale": 0.14, "motifs": [1, 3, 5, 7, 8], "spacing": 0.6},
+        {"layout": "grid", "bg": "#FFFFFF", "bg_style": "stripes", "bg2": "#FBE3E8", "motifs": [8], "cells": 5, "scale": 0.12, "rotate": 0}
+      ]
+    }
+  },
+  "counts_extra": [12, 300, 3600],
+  "included": ["8 seamless digital papers", "12 x 12 in, 300 DPI JPG", "Tile perfectly with no seams",
+               "Watercolor hearts, roses, cherries and bows", "Delivered in one ZIP file"],
+  "notes": ["12 x 12 in at 300 DPI (3600 x 3600 px)", "Seamless: tile them for any size",
+            "Works in Canva, Photoshop, Procreate", "Digital download, nothing shipped"],
+  "steps": ["Download the ZIP", "Unzip the 8 papers", "Use them in any project"],
+  "closeup_note": "Soft watercolor motifs, seamless edges",
+  "cf": {
+    "title": "8 Valentine Watercolor Digital Papers",
+    "category": "AI Generated Graphic > Patterns",
+    "price": 2,
+    "intro": "Romantic Valentine digital papers: 8 seamless watercolor patterns with hearts, roses, cherries and bows in pink, cream and deep red.",
+    "uses": ["Scrapbooking and junk journals", "Card making and gift wrap", "Sublimation and fabric printing",
+             "Backgrounds for social media and shop branding"],
+    "style": "Gentle watercolor motifs on soft pink, cream, sage, gingham and stripe backgrounds, plus one deep red paper.",
+    "tags": ["valentine", "valentines day", "digital paper", "seamless pattern", "watercolor", "hearts",
+             "roses", "cherries", "bows", "pink", "red", "scrapbook paper", "background", "pattern",
+             "junk journal", "gift wrap", "sublimation", "gingham", "romantic", "love", "february", "printable"]
+  }
+}
