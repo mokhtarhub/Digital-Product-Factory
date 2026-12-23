@@ -11,6 +11,9 @@ TRADEMARKS = [
     "sesame street", "dr seuss", "care bears", "my little pony", "hot wheels", "nascar", "chanel",
     "louis vuitton", "gucci", "cricut", "canva pro", "lisa frank", "studio ghibli", "totoro",
 ]
+# the options in "Add AI Generated Graphic" on the designer dashboard (checked December 2026)
+AI_CATEGORIES = ["AI Coloring Pages", "AI Graphics", "AI Illustrations", "AI Sketches",
+                 "AI Transparent PNGs", "AI Patterns"]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿⭐✅]")
 
 
@@ -22,8 +25,12 @@ def check_cf(c, counts):
         p.append(f"Creative Fabrica product name is {len(c.get('title', ''))} characters (max 40)")
     if len(c.get("tags", [])) < 15:
         p.append("Creative Fabrica: add more tags (aim 20-40)")
-    if c.get("ai_used", True) and "ai" not in c.get("category", "").lower():
-        p.append("Creative Fabrica: AI-made products must go in an AI category (e.g. 'AI Illustrations')")
+    if len(c.get("tags", [])) > 50:
+        p.append(f"Creative Fabrica: {len(c['tags'])} tags (max 50)")
+    if len(c.get("description", "")) <= 250:
+        p.append("Creative Fabrica: the description must be over 250 characters")
+    if c.get("ai_used", True) and c.get("category", "").split(">")[-1].strip() not in AI_CATEGORIES:
+        p.append("Creative Fabrica: AI-made products need one of these categories: " + ", ".join(AI_CATEGORIES))
     p += _common(c.get("title", "") + " " + " ".join(c.get("tags", [])) + " " + c.get("description", ""),
                  counts, "CF")
     return p
@@ -47,6 +54,6 @@ def _common(text, counts, where):
 
 def cf_md(c, files, ai_note):
     return (f"# Creative Fabrica listing\n\n**Product name** ({len(c['title'])}/40)\n\n{c['title']}\n\n"
-            f"**Category:** {c.get('category', '')}\n\n**Description**\n\n{c['description'].strip()}\n\n"
+            f"**Page:** Designer dashboard > Products > Add AI Generated Graphic\n\n**Category:** {c.get('category', '')}\n\n**Description**\n\n{c['description'].strip()}\n\n"
             + (f"{ai_note}\n\n" if ai_note else "") + f"**Tags ({len(c.get('tags', []))})**\n\n{', '.join(c.get('tags', []))}\n\n"
             f"**Price:** ${c.get('price', '')}\n\n**Upload:**\n" + "\n".join(f"- {f}" for f in files) + "\n")

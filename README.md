@@ -15,11 +15,11 @@
 - ✅ Checks itself: item count, real pixel size, name length, the AI category, famous brand names
 
 ## 1) What you need
-- **An image tool** for the drawings. The free plans of ChatGPT or Gemini are enough. (Higgsfield and others work too.)
+- **An image tool** for the drawings. [Google Flow](https://flow.google.com) works great for this; ChatGPT, Gemini, Higgsfield and others work too. Free limits change, so check yours.
 - **An AI agent to run the skill**, pick one:
   - **Claude app**: easiest; needs a paid plan.
   - **OpenCode**: free with free models, but you need Python on your computer.
-- **A Creative Fabrica store.** You apply for it, see [step 6](#6-open-your-creative-fabrica-store).
+- **A Creative Fabrica store.** You apply for it, see [step 7](#7-open-your-creative-fabrica-store).
 
 ## 2) Download
 1. Click the green **`<> Code`** button → **Download ZIP**.
@@ -37,7 +37,14 @@
 2. Install [OpenCode](https://opencode.ai) and pick a free model.
 3. Copy the `digital-product-factory` folder to `C:\Users\<you>\.config\opencode\skills\` (Mac/Linux: `~/.config/opencode/skills/`).
 
-## 4) Make the drawings
+## 4) Find an idea people already search for
+Once you have a store, open your designer dashboard → **Analytics**:
+- **Search Analytics**: what buyers search for the most, over 1 day, 7 days and 1 month.
+- **Suggested Designs**: searches that found **nothing**. People want it and nobody made it.
+
+Skip brands and characters (these lists are full of them), then **mix two words**, like `highland cow` + `valentine`. No store yet? Use the search box on the site and see what it suggests.
+
+## 5) Make the drawings
 Paste this in your image tool and change the words in brackets:
 
 ```
@@ -51,7 +58,7 @@ Look at it before you go on: nothing touching, no strange text, nothing that loo
 
 > Want more items in the pack? Make more sheets with the same style words, and give them all to the tool.
 
-## 5) Make the product
+## 6) Make the product
 1. Open a new chat inside an empty folder, attach your picture, and write:
    > /digital-product-factory make a clip art pack and digital papers from this sheet
 2. Answer the questions (theme, product type, style).
@@ -73,17 +80,17 @@ pip install -r requirements.txt
 python make_product.py products/valentine-clipart/spec.json
 ```
 
-## 6) Open your Creative Fabrica store
+## 7) Open your Creative Fabrica store
 Creative Fabrica reviews store requests, so **make a few good products first**:
 1. Put them on a portfolio (Behance and Instagram are accepted) and write your Creative Fabrica account email on that page, so they know it's yours.
-2. On your account page click **Open a store** and fill in the form.
+2. Go to [Creative Fabrica](https://www.creativefabrica.com/ref/4475529/) (affiliate link*), make an account, and on your account page click **Open a store** and fill in the form.
 3. If they reject it for quality or too few designs, you can apply again after 2 months. If it's only because they couldn't tell the portfolio is yours, fix it and apply again right away.
 
 Official guide: [How can I open a store?](https://help.creativefabrica.com/hc/en-us/articles/360015099500-How-can-I-open-a-store)
 
-## 7) Upload
+## 8) Upload
 Upload the ZIP and the 5 images in order, then paste the name, category, description, tags and price from `listing-cf.md`.
-> ⚠️ AI-made products **must** go in the AI category. The tool writes the right one for you.
+> ⚠️ AI-made products **must** go in the AI section: dashboard → **Products** → **Add AI Generated Graphic**, then pick the category the tool wrote for you.
 
 **How you get paid:** 50% of the net price when someone buys the product on its own, plus a share of the subscribers' pool, by points, when subscribers use your products. No income is guaranteed.
 
@@ -91,6 +98,8 @@ Upload the ZIP and the 5 images in order, then paste the name, category, descrip
 - Never use famous brands, characters or people (Disney, Hello Kitty, Barbie...), not in the art and not in the tags.
 - Don't upload the examples in this repo. Make your own.
 - Don't upload dozens of near-identical packs.
+
+\* Affiliate link: if you buy something after using it, we may earn a commission, at no extra cost to you. You can also go to creativefabrica.com directly.
 
 ---
 **License:** personal use. The products you make are yours to sell, but you can't sell or redistribute the tool itself. Details in [LICENSE](LICENSE).

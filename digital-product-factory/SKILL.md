@@ -11,10 +11,18 @@ Turns AI art into a finished Creative Fabrica product in 4 steps:
 
 ## Start here (ask first)
 
+If the user has no idea yet, help them pick one that people already search for. Two pages on the
+Creative Fabrica designer dashboard, under Analytics, show it for free:
+- **Search Analytics**: what buyers search most (last day, 7 days, month).
+- **Suggested Designs**: searches that returned NO results, so there is demand and no supply.
+Ask them to paste words from both. Drop brands, characters, teams, artists and font names, and
+words that are not a drawing theme. Then cross two words (an animal or style + an occasion, like
+"highland cow" + "valentine"): narrower means less competition. For holidays, start 6-10 weeks early.
+
 Ask in one short round, with options where possible: what theme, which product type (see the
 table), which style and colours, and whether they already have the art. If they have no art yet,
-write the ready-to-paste prompt for them (Step 1), tell them any image tool works (ChatGPT or
-Gemini free plans are enough), and wait for the image. If they attached the art, go on.
+write the ready-to-paste prompt for them (Step 1), tell them any image tool works (Google
+Flow is a good one; ChatGPT, Gemini and others work too), and wait for the image. If they attached the art, go on.
 
 Work in the user's own folder: make `<slug>/art/` and `<slug>/spec.json` there and run the engine
 from this skill's folder on that spec. The engine writes `<slug>/out/` next to the spec. Never
@@ -109,8 +117,9 @@ Look at the preview images and a few product files before uploading (clip art on
 - **Product name: max 40 characters.** Count + main keyword + type:
   `40 Valentine Watercolor Clipart PNG`, `40 Valentine Digital Papers`.
 - **Category:** AI-made products must go in the AI category:
-  `AI Generated Graphic > Illustrations` (clip art, wall art), `> Patterns` (papers),
-  `> Coloring Pages`.
+  dashboard → Products → **Add AI Generated Graphic**, then `AI Transparent PNGs` (clip art),
+  `AI Patterns` (papers), `AI Illustrations` (wall art), `AI Coloring Pages`, `AI Graphics`
+  (mixed bundles) or `AI Sketches`. Never use the normal "Add Graphic" page for AI art.
 - **Tags: 20–40**, short words and phrases buyers search: theme, holiday, objects in the pack,
   style, colours, uses (sublimation, scrapbook, junk journal, card making, stickers…).
 - **Description:** written by the engine from `intro`, `included`, `uses` and `style`, in the
